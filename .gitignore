@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+data/lau_tabellen_teil.json
+data/lau_tabellen_quick.json
